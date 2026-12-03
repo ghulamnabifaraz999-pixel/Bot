@@ -1,37 +1,13 @@
-{
-  "name": "AFK Bot",
   "bot-account": {
-    "username": "BOT_67",
-    "password": "",
-    "type": "offline"
-  },
-  "server": {
-    "ip": "Meowcatss.aternos.me",
-    "port": 44850,
-    "version": "",
-    "try-creative": false
-  },
-  "position": {
-    "enabled": true,
-    "x": 0,
-    "y": 100,
-    "z": 0
-  },
-  "utils": {
-    "auto-auth": {
-      "enabled": true,
-      "password": "chalol78"
+    "x": 0
+    "z
+    "auto   "password": "chalol78"
     },
     "anti-afk": {
       "enabled": true,
-      "sneak": true
-    },
-    "chat-messages": {
-      "enabled": true,
-      "repeat": true,
-      "repeat-delay": 120,
-      "messages": [
-        "I'm a regular player",
+  ": true
+          "enabled": true, tru      "messages": [
+        "I regular player",
         "Subscribe to Slobos!",
         "I like to play Minecraft!"
       ]
@@ -61,15 +37,12 @@
       "enabled": true,
       "interval": 10000
     }
-  },
-  "modules": {
+  }": {
     "avoidMobs": true,
     "combat": true,
-    "beds": false,
-    "chat": true,
-    "console-commands": true
-  },
-  "combat": {
+    "beds
+    "chat": tru  },
+  at": {
     "attack-mobs": true,
     "auto-eat": true
   },
@@ -80,11 +53,8 @@
   "discord": {
     "enabled": false,
     "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
-    "events": {
-      "connect": true,
-      "disconnect": true,
-      "chat": false
-    }
+    "even
+      "connectru    }
   },
   "chat": {
     "respond": true
